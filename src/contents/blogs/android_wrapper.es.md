@@ -1,7 +1,7 @@
 ---
 title: 'Jugar en el móvil un port que no era para móvil: mi adaptador Android con ayuda de la IA'
-createAt: '2026-12-29'
-updateAt: '2026-12-29'
+createAt: '2026-12-28'
+updateAt: '2026-12-28'
 author: 'David Alfonso Pereira'
 authorPhoto: '/david-portafolio/profile.webp'
 authorPhotoAlt: 'David Alfonso'
