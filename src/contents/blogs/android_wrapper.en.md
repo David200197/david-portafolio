@@ -1,7 +1,7 @@
 ---
 title: 'Playing a desktop-only port on mobile: my Android wrapper with help from AI'
-createAt: '2026-12-29'
-updateAt: '2026-12-29'
+createAt: '2026-12-28'
+updateAt: '2026-12-28'
 author: 'David Alfonso Pereira'
 authorPhoto: '/david-portafolio/profile.webp'
 authorPhotoAlt: 'David Alfonso'
